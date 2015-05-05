@@ -24,7 +24,7 @@ A storage provider is *instanced* to allow for multiple accounts for a given pro
 Possible methods and properties:
 
 * Guid StorageProviderId { get; }
-* StorageProviderFactoryParameters Parameters { get; }
+* StorageProviderParameters Parameters { get; }
 * IStorageContainer GetDefaultContainer()
 * IStorage GetStorage(string storageId)
 
@@ -66,9 +66,9 @@ A provider factory creates a type of provider, such as `GitLabStorageProvider`, 
 Possible methods and properties:
 
 * string StorageProviderFactoryId { get; }
-* IStorageProvider CreateProvider(StorageProviderFactoryParameters parameters)
+* IStorageProvider CreateProvider(StorageProviderParameters parameters)
 
-# `StorageProviderFactoryParameters`
+# `StorageProviderParameters`
 
 Extends `Dictionary<string, object>` (which must be serializable via YAML) to provide information about a storage provider.
 
